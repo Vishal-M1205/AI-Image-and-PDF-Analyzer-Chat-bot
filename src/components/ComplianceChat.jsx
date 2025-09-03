@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import { GoogleGenerativeAI } from '@google/generative-ai';
 
 function ComplianceChat({ file, rules, findings }) {
-  const genAI = new GoogleGenerativeAI("AIzaSyCcJ4GHHnfxHuoV78dk2E8bl3Xl4-39zRU"); // replace with yours
+  const genAI = new GoogleGenerativeAI(import.meta.env.API_KEY); // replace with yours
   const model = genAI.getGenerativeModel({ model: 'models/gemini-1.5-flash' });
 
   const [question, setQuestion] = useState('');
