@@ -1,0 +1,4 @@
+standard,article,requirement,keywords,recommendation
+ISO 27001,A.9.1.2,"Users shall be provided access to network services only if they have been specifically authorized.","network access, authorization, user approval","Include a section describing how user network access is authorized and monitored."
+GDPR,Article 17,"The data subject shall have the right to obtain erasure of personal data.","erase, delete, personal data, right to be forgotten","State the procedure for user data deletion requests."
+HIPAA,164.308(a)(1),"Security management process to prevent, detect, contain, and correct security violations.","risk analysis, risk management","Add details about periodic risk analysis and risk mitigation processes."
